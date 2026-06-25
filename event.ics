@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Baby Shower Invitation//Patricia Polanco//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:patricia-polanco-baby-shower-20260719T213000Z@example.com
+DTSTAMP:20260625T000000Z
+DTSTART:20260719T213000Z
+DTEND:20260719T233000Z
+SUMMARY:Patricia Polanco Baby Shower
+LOCATION:Larkspur Amenity Center, 200 Freeman Ranch St., Leander, TX 78641
+DESCRIPTION:A Sweet Little Bun Is in the Oven baby shower honoring Patricia Polanco. Dress code: soft nude palette colors—cream, ivory, beige, oat, camel, taupe, and light brown. Amazon Registry: https://www.amazon.com/baby-reg/patricia-polanco-august-2026-libertyhill/2IKKMQRYYS1BU
+END:VEVENT
+END:VCALENDAR
